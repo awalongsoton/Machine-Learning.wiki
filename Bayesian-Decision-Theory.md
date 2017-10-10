@@ -1,0 +1,1 @@
+https://www.cse.buffalo.edu/~jcorso/t/CSE555/files/lecture_bayesiandecision.pdf
