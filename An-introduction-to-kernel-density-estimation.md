@@ -1,0 +1,2 @@
+http://www.mvstat.net/tduong/research/seminars/seminar-2001-05/
+This talk is divided into three parts: first is on histograms, on how to construct them and their properties. Next are kernel density estimators - how they are a generalisation and improvement over histograms. Finally is on how to choose the most appropriate, 'nice' kernels so that we extract all the important features of the data.
